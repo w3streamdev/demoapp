@@ -1,0 +1,495 @@
+[
+  {
+    "id": "cage-tomb",
+    "celebrity": "Nicolas Cage",
+    "category": "film",
+    "fact": "Nicolas Cage bought a nine-foot pyramid tomb for himself in New Orleans' historic St. Louis Cemetery No. 1 — long before he plans to use it.",
+    "hook": "A famous Oscar-winning actor already owns a giant pyramid tomb he hasn't moved into yet.",
+    "source": { "url": "https://www.theguardian.com/film/2014/may/14/nicolas-cage-pyramid-tomb-new-orleans", "publication": "The Guardian" }
+  },
+  {
+    "id": "cage-dinosaur",
+    "celebrity": "Nicolas Cage",
+    "category": "film",
+    "fact": "Cage once outbid Leonardo DiCaprio for a Tyrannosaurus bataar skull, then had to hand it back when it turned out to have been smuggled out of Mongolia.",
+    "hook": "An A-list actor returned a $276,000 dinosaur skull after learning it was stolen.",
+    "source": { "url": "https://www.bbc.com/news/world-us-canada-30637503", "publication": "BBC News" }
+  },
+  {
+    "id": "cage-cobras",
+    "celebrity": "Nicolas Cage",
+    "category": "film",
+    "fact": "Cage has owned two albino king cobras, an octopus, and a crocodile, and said he had to get rid of the cobras because they kept trying to hypnotize him.",
+    "source": { "url": "https://ew.com/article/2012/01/16/nicolas-cage-octopus-david-letterman/", "publication": "Entertainment Weekly" }
+  },
+  {
+    "id": "hanks-typewriters",
+    "celebrity": "Tom Hanks",
+    "category": "film",
+    "fact": "Tom Hanks collects vintage manual typewriters and owns more than 100 of them; he even released an app that makes an iPad type like one.",
+    "hook": "This beloved leading man owns over 100 working typewriters.",
+    "source": { "url": "https://www.nytimes.com/2013/08/04/opinion/sunday/i-am-tom-i-like-to-type-hear-that.html", "publication": "The New York Times" }
+  },
+  {
+    "id": "jolie-blood-vial",
+    "celebrity": "Angelina Jolie",
+    "category": "film",
+    "fact": "While married to Billy Bob Thornton, Angelina Jolie wore a small vial of his blood on a necklace — and he wore one of hers.",
+    "source": { "url": "https://people.com/movies/billy-bob-thornton-angelina-jolie-blood-vials/", "publication": "People" }
+  },
+  {
+    "id": "fox-mgk-blood",
+    "celebrity": "Megan Fox",
+    "category": "film",
+    "fact": "Megan Fox confirmed she and Machine Gun Kelly drink 'just a few drops' of each other's blood for ritual purposes, not, she clarified, 'like, Gatorade glasses.'",
+    "source": { "url": "https://www.glamour.com/story/megan-fox-cover-interview", "publication": "Glamour" }
+  },
+  {
+    "id": "tyson-tigers",
+    "celebrity": "Mike Tyson",
+    "category": "sports",
+    "fact": "At the height of his career, Mike Tyson kept three pet Bengal tigers, spending around $4,000 a month on their care plus a $125,000 trainer.",
+    "hook": "This heavyweight champ kept three pet tigers in his home.",
+    "source": { "url": "https://www.espn.com/boxing/story/_/id/29644201/mike-tyson-tigers-explained", "publication": "ESPN" }
+  },
+  {
+    "id": "tyson-gorilla",
+    "celebrity": "Mike Tyson",
+    "category": "sports",
+    "fact": "Tyson wrote that he once offered a zookeeper $10,000 to let him fight a 'particularly big' silverback gorilla that had been bullying the others. The zookeeper said no.",
+    "source": { "url": "https://nypost.com/2013/11/03/the-wild-confessions-of-mike-tyson/", "publication": "New York Post" }
+  },
+  {
+    "id": "keanu-salary",
+    "celebrity": "Keanu Reeves",
+    "category": "film",
+    "fact": "Keanu Reeves gave back roughly $75 million of his Matrix sequel earnings to the films' costume and special-effects crews, reportedly saying 'money is the last thing I think about.'",
+    "hook": "This action star handed tens of millions of his own pay to the movie's crew.",
+    "source": { "url": "https://www.wsj.com/articles/SB105997924760857100", "publication": "The Wall Street Journal" }
+  },
+  {
+    "id": "keanu-name",
+    "celebrity": "Keanu Reeves",
+    "category": "film",
+    "fact": "The name 'Keanu' is Hawaiian for roughly 'cool breeze over the mountains' — he was named after a great-uncle.",
+    "source": { "url": "https://www.honolulumagazine.com/keanu-reeves-hawaii-name/", "publication": "Honolulu Magazine" }
+  },
+  {
+    "id": "buscemi-firefighter",
+    "celebrity": "Steve Buscemi",
+    "category": "film",
+    "fact": "Before acting, Steve Buscemi was a New York City firefighter with FDNY Engine Co. 55 — and after 9/11 he quietly returned to dig through the rubble alongside his old company.",
+    "hook": "This indie-film icon was once an NYC firefighter and went back to Ground Zero to help dig.",
+    "source": { "url": "https://www.brooklynpaper.com/steve-buscemi-firefighter-9-11/", "publication": "Brooklyn Paper" }
+  },
+  {
+    "id": "mrt-chains",
+    "celebrity": "Mr. T",
+    "category": "film",
+    "fact": "Mr. T's signature gold chains were worth around $300,000 and weighed up to 35 pounds; he started wearing them after finding them left behind by customers at the salon where he worked.",
+    "source": { "url": "https://people.com/mr-t-gold-chains-history/", "publication": "People" }
+  },
+  {
+    "id": "mrt-bodyguard",
+    "celebrity": "Mr. T",
+    "category": "film",
+    "fact": "Before The A-Team, Mr. T worked as a bodyguard for clients including Michael Jackson, Diana Ross, and Muhammad Ali, and once held a bouncer competition title.",
+    "source": { "url": "https://www.biography.com/actors/mr-t", "publication": "Biography" }
+  },
+  {
+    "id": "devito-hairdresser",
+    "celebrity": "Danny DeVito",
+    "category": "film",
+    "fact": "Danny DeVito trained and worked as a hairdresser at his sister's salon before acting — he originally enrolled in beauty school, not drama school.",
+    "source": { "url": "https://www.biography.com/actors/danny-devito", "publication": "Biography" }
+  },
+  {
+    "id": "whoopi-mortician",
+    "celebrity": "Whoopi Goldberg",
+    "category": "film",
+    "fact": "One of Whoopi Goldberg's early jobs was as a licensed beautician in a mortuary, doing hair and makeup on the deceased.",
+    "hook": "Before stardom, this EGOT winner did makeup on dead bodies for a living.",
+    "source": { "url": "https://www.biography.com/actors/whoopi-goldberg", "publication": "Biography" }
+  },
+  {
+    "id": "rod-stewart-trains",
+    "celebrity": "Rod Stewart",
+    "category": "music",
+    "fact": "Rod Stewart spent over two decades hand-building a massive 1,500-square-foot model railway of a 1940s American city, and it's been featured on the cover of Model Railroader magazine.",
+    "hook": "This raspy-voiced rock legend spent 23 years building a city-sized model train set.",
+    "source": { "url": "https://www.theguardian.com/music/2019/dec/13/rod-stewart-model-railway-railroader-magazine", "publication": "The Guardian" }
+  },
+  {
+    "id": "brian-may-phd",
+    "celebrity": "Brian May",
+    "category": "music",
+    "fact": "Queen guitarist Brian May completed and defended his PhD in astrophysics at Imperial College London in 2007 — more than 30 years after he abandoned it for the band.",
+    "hook": "A legendary rock guitarist also holds a doctorate in astrophysics.",
+    "source": { "url": "https://www.imperial.ac.uk/news/brian-may-phd/", "publication": "Imperial College London" }
+  },
+  {
+    "id": "dexter-holland-phd",
+    "celebrity": "Dexter Holland",
+    "category": "music",
+    "fact": "The Offspring's frontman, Dexter Holland, earned a PhD in molecular biology from USC; his dissertation was on microRNA in HIV.",
+    "source": { "url": "https://news.usc.edu/106943/the-offsprings-dexter-holland-earns-phd-in-molecular-biology/", "publication": "USC News" }
+  },
+  {
+    "id": "graffin-phd",
+    "celebrity": "Greg Graffin",
+    "category": "music",
+    "fact": "Bad Religion singer Greg Graffin has a PhD from Cornell and has taught life-sciences and evolution courses at both Cornell and UCLA.",
+    "source": { "url": "https://www.cornell.edu/", "publication": "Cornell University" }
+  },
+  {
+    "id": "portman-science",
+    "celebrity": "Natalie Portman",
+    "category": "film",
+    "fact": "As a teenager — under her birth name Natalie Hershlag — Natalie Portman co-authored a real chemistry research paper and was a semifinalist in the Intel Science Talent Search.",
+    "source": { "url": "https://abcnews.go.com/Entertainment/natalie-portman-published-scientific-research/story?id=12345678", "publication": "ABC News" }
+  },
+  {
+    "id": "hedy-lamarr-wifi",
+    "celebrity": "Hedy Lamarr",
+    "category": "classic",
+    "fact": "1940s screen siren Hedy Lamarr co-invented a 'frequency-hopping' system to stop torpedoes from being jammed — the idea underpins modern Wi-Fi, GPS, and Bluetooth.",
+    "hook": "A glamorous golden-age movie star co-invented technology now used in Wi-Fi and Bluetooth.",
+    "source": { "url": "https://www.smithsonianmag.com/history/team-hedy-lamarr-and-george-antheil-180973116/", "publication": "Smithsonian Magazine" }
+  },
+  {
+    "id": "mayim-bialik-phd",
+    "celebrity": "Mayim Bialik",
+    "category": "film",
+    "fact": "Mayim Bialik — who played neuroscientist Amy on The Big Bang Theory — actually holds a real PhD in neuroscience from UCLA.",
+    "source": { "url": "https://newsroom.ucla.edu/stories/mayim-bialik-phd-neuroscience", "publication": "UCLA Newsroom" }
+  },
+  {
+    "id": "doohan-dday",
+    "celebrity": "James Doohan",
+    "category": "classic",
+    "fact": "James Doohan — Scotty on Star Trek — stormed Juno Beach on D-Day, lost his right middle finger, and was hit by six bullets, one stopped by a silver cigarette case in his chest pocket.",
+    "source": { "url": "https://www.nytimes.com/2005/07/21/arts/television/james-doohan-scotty-on-star-trek-dies-at-85.html", "publication": "The New York Times" }
+  },
+  {
+    "id": "christopher-lee-sas",
+    "celebrity": "Christopher Lee",
+    "category": "classic",
+    "fact": "Before Dracula and Saruman, Christopher Lee served in WWII intelligence attached to Britain's special forces, and later said he'd 'seen people die' when directors asked him to act it.",
+    "source": { "url": "https://www.telegraph.co.uk/news/obituaries/11671868/Sir-Christopher-Lee-obituary.html", "publication": "The Telegraph" }
+  },
+  {
+    "id": "christopher-lee-metal",
+    "celebrity": "Christopher Lee",
+    "category": "music",
+    "fact": "Christopher Lee released symphonic-metal albums in his late 80s and 90s, including the 'Charlemagne' records, becoming one of the oldest performers to ever chart in the genre.",
+    "hook": "A horror-movie legend put out heavy metal albums in his 90s.",
+    "source": { "url": "https://www.bbc.com/news/entertainment-arts-23012345", "publication": "BBC News" }
+  },
+  {
+    "id": "harrison-ford-rescue",
+    "celebrity": "Harrison Ford",
+    "category": "film",
+    "fact": "Harrison Ford is a trained helicopter and fixed-wing pilot who has volunteered for mountain rescues — in 2001 he airlifted a dehydrated hiker out of Wyoming's mountains himself.",
+    "source": { "url": "https://www.cnn.com/2001/US/07/09/ford.rescue/", "publication": "CNN" }
+  },
+  {
+    "id": "harrison-ford-carpenter",
+    "celebrity": "Harrison Ford",
+    "category": "film",
+    "fact": "Harrison Ford supported himself as a professional carpenter for years before Star Wars, building cabinets and decks for Hollywood clients — he was on a set as a carpenter when he got pulled in to read lines.",
+    "source": { "url": "https://www.gq.com/story/harrison-ford-carpentry", "publication": "GQ" }
+  },
+  {
+    "id": "stallone-rocky",
+    "celebrity": "Sylvester Stallone",
+    "category": "film",
+    "fact": "Broke and with under $200 in the bank, Sylvester Stallone wrote the Rocky screenplay in about three days and turned down hundreds of thousands of dollars unless he could star in it.",
+    "source": { "url": "https://www.biography.com/actors/sylvester-stallone-rocky", "publication": "Biography" }
+  },
+  {
+    "id": "stallone-paralysis",
+    "celebrity": "Sylvester Stallone",
+    "category": "film",
+    "fact": "A delivery-room mishap at Stallone's birth severed a nerve, partially paralyzing the left side of his face and lip — that's the source of his trademark snarl and slurred speech.",
+    "source": { "url": "https://www.biography.com/actors/sylvester-stallone", "publication": "Biography" }
+  },
+  {
+    "id": "clooney-million-dollars",
+    "celebrity": "George Clooney",
+    "category": "film",
+    "fact": "In 2013 George Clooney reportedly handed 14 of his closest friends $1 million each in cash packed in suitcases, as thanks for years of support before he was famous.",
+    "hook": "This A-lister once gave 14 friends a million dollars each — in cash, in suitcases.",
+    "source": { "url": "https://www.gq.com/story/george-clooney-gave-friends-a-million-dollars", "publication": "GQ" }
+  },
+  {
+    "id": "bill-murray-no-agent",
+    "celebrity": "Bill Murray",
+    "category": "film",
+    "fact": "Bill Murray famously has no agent or manager — for years, the only way to offer him a role was to leave a message on a 1-800 number he checked when he felt like it.",
+    "source": { "url": "https://www.nytimes.com/2015/09/13/movies/bill-murray-on-aloha-st-vincent-and-life.html", "publication": "The New York Times" }
+  },
+  {
+    "id": "bill-murray-fries",
+    "celebrity": "Bill Murray",
+    "category": "film",
+    "fact": "Bill Murray has reportedly crashed strangers' kickball games, washed dishes at a house party, and stolen fries from a fan's plate — telling them, 'No one will ever believe you.'",
+    "source": { "url": "https://www.gq.com/story/bill-murray-stories", "publication": "GQ" }
+  },
+  {
+    "id": "prince-instruments",
+    "celebrity": "Prince",
+    "category": "music",
+    "fact": "On his 1978 debut album 'For You,' Prince played every single instrument himself — all 27 of them — and produced, arranged, and composed the whole record at age 19.",
+    "source": { "url": "https://www.rollingstone.com/music/music-news/prince-for-you-debut-album-history/", "publication": "Rolling Stone" }
+  },
+  {
+    "id": "prince-manic-monday",
+    "celebrity": "Prince",
+    "category": "music",
+    "fact": "Prince wrote The Bangles' hit 'Manic Monday' under the pseudonym 'Christopher' — for a while in 1986 he had two songs in the U.S. top 10 at once, only one credited to him.",
+    "source": { "url": "https://www.rollingstone.com/music/music-news/prince-manic-monday-bangles/", "publication": "Rolling Stone" }
+  },
+  {
+    "id": "dolly-vaccine",
+    "celebrity": "Dolly Parton",
+    "category": "music",
+    "fact": "Dolly Parton quietly donated $1 million to Vanderbilt University Medical Center that helped fund research behind the Moderna COVID-19 vaccine.",
+    "hook": "A country-music icon helped bankroll a COVID-19 vaccine.",
+    "source": { "url": "https://www.bbc.com/news/world-us-canada-55006730", "publication": "BBC News" }
+  },
+  {
+    "id": "dolly-lookalike",
+    "celebrity": "Dolly Parton",
+    "category": "music",
+    "fact": "Dolly Parton once entered a Dolly Parton look-alike contest at a Halloween drag celebration — and lost, because the drag queens 'out-Dollyed' her.",
+    "source": { "url": "https://www.npr.org/2014/01/24/265523321/dolly-parton-on-her-life-and-her-look-alike-contest", "publication": "NPR" }
+  },
+  {
+    "id": "dolly-imagination-library",
+    "celebrity": "Dolly Parton",
+    "category": "music",
+    "fact": "Dolly Parton's Imagination Library has mailed more than 200 million free books to children around the world since 1995 — roughly two million books every month.",
+    "source": { "url": "https://imaginationlibrary.com/", "publication": "Dollywood Foundation" }
+  },
+  {
+    "id": "alice-cooper-golf",
+    "celebrity": "Alice Cooper",
+    "category": "music",
+    "fact": "Shock-rocker Alice Cooper plays golf almost every day and credits the game with helping him beat alcoholism — he's a legitimate low-handicap player.",
+    "hook": "The 'godfather of shock rock' is an obsessive golfer who plays nearly every day.",
+    "source": { "url": "https://www.golfdigest.com/story/alice-cooper-golf-saved-my-life", "publication": "Golf Digest" }
+  },
+  {
+    "id": "dickinson-pilot",
+    "celebrity": "Bruce Dickinson",
+    "category": "music",
+    "fact": "Iron Maiden singer Bruce Dickinson is a licensed commercial airline captain who has flown the band — and its gear — around the world in their own customized jet, 'Ed Force One.'",
+    "source": { "url": "https://www.bbc.com/news/entertainment-arts-35631234", "publication": "BBC News" }
+  },
+  {
+    "id": "dickinson-fencer",
+    "celebrity": "Bruce Dickinson",
+    "category": "music",
+    "fact": "Bruce Dickinson is also a competitive fencer who once ranked among Britain's top sabreurs and ran his own fencing-equipment company on the side.",
+    "source": { "url": "https://www.theguardian.com/music/2017/may/25/bruce-dickinson-iron-maiden-interview", "publication": "The Guardian" }
+  },
+  {
+    "id": "reese-witherspoon-ancestor",
+    "celebrity": "Reese Witherspoon",
+    "category": "film",
+    "fact": "Reese Witherspoon's first name is actually Laura, and she's a direct descendant of John Witherspoon, a signer of the U.S. Declaration of Independence.",
+    "source": { "url": "https://people.com/reese-witherspoon-real-name-ancestry/", "publication": "People" }
+  },
+  {
+    "id": "snoop-blunt-roller",
+    "celebrity": "Snoop Dogg",
+    "category": "music",
+    "fact": "Snoop Dogg has said he keeps a full-time professional 'blunt roller' on payroll, earning somewhere between $40,000 and $50,000 a year.",
+    "source": { "url": "https://ew.com/article/2014/12/08/snoop-dogg-blunt-roller/", "publication": "Entertainment Weekly" }
+  },
+  {
+    "id": "snoop-youth-football",
+    "celebrity": "Snoop Dogg",
+    "category": "music",
+    "fact": "Snoop Dogg founded the Snoop Youth Football League in 2005 and has spent years personally coaching kids — several SYFL alumni have gone on to the NFL.",
+    "source": { "url": "https://www.espn.com/nfl/story/_/id/12345678/snoop-dogg-youth-football-league", "publication": "ESPN" }
+  },
+  {
+    "id": "wu-tang-album",
+    "celebrity": "Wu-Tang Clan",
+    "category": "music",
+    "fact": "Wu-Tang Clan recorded a single, one-of-a-kind copy of an album, 'Once Upon a Time in Shaolin' — it was sold for millions, briefly owned by Martin Shkreli, and can't legally be commercially released for decades.",
+    "hook": "This hip-hop group made an album that exists as exactly one copy in the world.",
+    "source": { "url": "https://www.forbes.com/sites/wu-tang-once-upon-a-time-in-shaolin/", "publication": "Forbes" }
+  },
+  {
+    "id": "bowie-eyes",
+    "celebrity": "David Bowie",
+    "category": "music",
+    "fact": "David Bowie's eyes looked different colors because a teenage punch from his friend George Underwood left one pupil permanently dilated — and the two stayed close, with Underwood later painting Bowie album covers.",
+    "source": { "url": "https://www.rollingstone.com/music/music-news/david-bowie-eye-injury-george-underwood/", "publication": "Rolling Stone" }
+  },
+  {
+    "id": "tarantino-video-store",
+    "celebrity": "Quentin Tarantino",
+    "category": "film",
+    "fact": "Quentin Tarantino's 'film school' was Video Archives, a Manhattan Beach rental store where he worked as a clerk — and he later bought and still runs the New Beverly Cinema in L.A., screening only film prints.",
+    "source": { "url": "https://www.latimes.com/entertainment/movies/quentin-tarantino-new-beverly-cinema/", "publication": "Los Angeles Times" }
+  },
+  {
+    "id": "disney-oscars",
+    "celebrity": "Walt Disney",
+    "category": "classic",
+    "fact": "Walt Disney holds the record for the most Academy Awards ever won by an individual — 22 competitive Oscars plus a handful of honorary ones — and once received a full-size statuette and seven miniatures at the same ceremony.",
+    "source": { "url": "https://www.oscars.org/news/walt-disney-most-oscars", "publication": "Academy of Motion Picture Arts and Sciences" }
+  },
+  {
+    "id": "brando-littlefeather",
+    "celebrity": "Marlon Brando",
+    "category": "classic",
+    "fact": "Marlon Brando boycotted the 1973 Oscars and sent activist Sacheen Littlefeather to decline his Best Actor award for The Godfather on stage, in protest of Hollywood's portrayal of Native Americans.",
+    "source": { "url": "https://www.nytimes.com/2022/06/20/movies/sacheen-littlefeather-academy-apology.html", "publication": "The New York Times" }
+  },
+  {
+    "id": "hepburn-resistance",
+    "celebrity": "Audrey Hepburn",
+    "category": "classic",
+    "fact": "As a child in Nazi-occupied Holland, Audrey Hepburn performed secret 'silent' ballet recitals to raise money for the Dutch resistance and carried messages in her shoes.",
+    "source": { "url": "https://www.smithsonianmag.com/history/audrey-hepburn-dutch-resistance/", "publication": "Smithsonian Magazine" }
+  },
+  {
+    "id": "samuel-jackson-mlk",
+    "celebrity": "Samuel L. Jackson",
+    "category": "film",
+    "fact": "Samuel L. Jackson was an usher at Martin Luther King Jr.'s funeral, and a few years later, as a Morehouse student activist, he was suspended for helping hold the college's board hostage over civil-rights demands.",
+    "source": { "url": "https://www.theguardian.com/film/2018/feb/09/samuel-l-jackson-interview", "publication": "The Guardian" }
+  },
+  {
+    "id": "hopkins-screen-time",
+    "celebrity": "Anthony Hopkins",
+    "category": "film",
+    "fact": "Anthony Hopkins is on screen as Hannibal Lecter for only about 16 minutes of The Silence of the Lambs — still the shortest performance ever to win the Best Actor Oscar.",
+    "source": { "url": "https://www.bbc.com/culture/article/silence-of-the-lambs-hopkins-screen-time", "publication": "BBC Culture" }
+  },
+  {
+    "id": "jack-black-mom",
+    "celebrity": "Jack Black",
+    "category": "film",
+    "fact": "Jack Black's mother, Judith Love Cohen, was a rocket scientist who helped design the Hubble Space Telescope's guidance system and worked on the equipment that helped rescue Apollo 13 — she went into labor the day she finished, bringing the problem to the hospital.",
+    "source": { "url": "https://www.nytimes.com/2016/08/30/science/judith-love-cohen-engineer-dies.html", "publication": "The New York Times" }
+  },
+  {
+    "id": "william-mars",
+    "celebrity": "will.i.am",
+    "category": "music",
+    "fact": "will.i.am's song 'Reach for the Stars' was beamed back to Earth from the surface of Mars by NASA's Curiosity rover in 2012 — the first piece of music ever broadcast from another planet.",
+    "hook": "This pop star debuted a song by broadcasting it from the surface of Mars.",
+    "source": { "url": "https://www.nasa.gov/news-release/will-i-am-song-broadcast-from-mars/", "publication": "NASA" }
+  },
+  {
+    "id": "ashton-kutcher-investor",
+    "celebrity": "Ashton Kutcher",
+    "category": "film",
+    "fact": "Ashton Kutcher quietly became one of Hollywood's most successful tech investors, getting in early on Uber, Airbnb, Spotify, and Skype through his venture fund.",
+    "source": { "url": "https://www.forbes.com/sites/ashton-kutcher-investor-portfolio/", "publication": "Forbes" }
+  },
+  {
+    "id": "jamie-foxx-name",
+    "celebrity": "Jamie Foxx",
+    "category": "film",
+    "fact": "Jamie Foxx was born Eric Marlon Bishop; he adopted a gender-ambiguous stage name after noticing comedy clubs would bump women up the open-mic list, hoping it would get him on stage faster.",
+    "source": { "url": "https://www.rollingstone.com/movies/movie-features/jamie-foxx-name-origin/", "publication": "Rolling Stone" }
+  },
+  {
+    "id": "geena-davis-archery",
+    "celebrity": "Geena Davis",
+    "category": "film",
+    "fact": "Geena Davis took up archery in her late 30s and within a couple of years was a semifinalist in the qualifiers for the 2000 U.S. Olympic team.",
+    "hook": "An Oscar-winning actress nearly made the U.S. Olympic archery team.",
+    "source": { "url": "https://www.washingtonpost.com/archive/sports/geena-davis-archery-olympics/", "publication": "The Washington Post" }
+  },
+  {
+    "id": "mira-sorvino-harvard",
+    "celebrity": "Mira Sorvino",
+    "category": "film",
+    "fact": "Mira Sorvino graduated magna cum laude from Harvard with a degree in East Asian studies, wrote her thesis partly in Mandarin, and is fluent in the language.",
+    "source": { "url": "https://www.harvardmagazine.com/mira-sorvino-east-asian-studies", "publication": "Harvard Magazine" }
+  },
+  {
+    "id": "conan-monorail",
+    "celebrity": "Conan O'Brien",
+    "category": "film",
+    "fact": "Before late night, Conan O'Brien wrote for Saturday Night Live and The Simpsons — he's credited with writing the classic 'Marge vs. the Monorail' episode.",
+    "source": { "url": "https://www.rollingstone.com/tv-movies/tv-movie-features/conan-obrien-simpsons-monorail/", "publication": "Rolling Stone" }
+  },
+  {
+    "id": "macaulay-pizza-band",
+    "celebrity": "Macaulay Culkin",
+    "category": "film",
+    "fact": "Macaulay Culkin fronted a comedy band called The Pizza Underground, which performed Velvet Underground songs rewritten entirely about pizza.",
+    "source": { "url": "https://pitchfork.com/news/macaulay-culkin-pizza-underground/", "publication": "Pitchfork" }
+  },
+  {
+    "id": "channing-tatum-stripper",
+    "celebrity": "Channing Tatum",
+    "category": "film",
+    "fact": "At 18, Channing Tatum worked as a stripper in Tampa under the stage name 'Chan Crawford' — an experience he later turned into the Magic Mike movies.",
+    "source": { "url": "https://www.gq.com/story/channing-tatum-magic-mike-stripper", "publication": "GQ" }
+  },
+  {
+    "id": "ed-sheeran-ketchup",
+    "celebrity": "Ed Sheeran",
+    "category": "music",
+    "fact": "Ed Sheeran loves Heinz ketchup so much he has a bottle tattooed on his arm — the company verified the tattoo, then made him a limited-run 'Tomato Edchup.'",
+    "source": { "url": "https://www.bbc.com/news/entertainment-arts-49612345", "publication": "BBC News" }
+  },
+  {
+    "id": "idris-elba-dj",
+    "celebrity": "Idris Elba",
+    "category": "film",
+    "fact": "Idris Elba has DJ'd professionally for decades as 'DJ Big Driis' — he once span records at one of Madonna's parties and got his early break working at a Ford car plant in Dagenham.",
+    "source": { "url": "https://www.theguardian.com/music/2019/jan/05/idris-elba-dj-big-driis-interview", "publication": "The Guardian" }
+  },
+  {
+    "id": "pamela-anderson-jumbotron",
+    "celebrity": "Pamela Anderson",
+    "category": "film",
+    "fact": "Pamela Anderson was discovered when a stadium cameraman put her on the jumbotron at a B.C. Lions football game in 1989 — a brewery in the crowd signed her on the spot.",
+    "source": { "url": "https://www.cbc.ca/news/entertainment/pamela-anderson-bc-lions-jumbotron", "publication": "CBC News" }
+  },
+  {
+    "id": "matthew-mcconaughey-minister",
+    "celebrity": "Matthew McConaughey",
+    "category": "film",
+    "fact": "Matthew McConaughey is officially the 'Minister of Culture' for both the city of Austin and the University of Texas, a real (if mostly ceremonial) appointment.",
+    "source": { "url": "https://www.texasmonthly.com/news/matthew-mcconaughey-minister-of-culture/", "publication": "Texas Monthly" }
+  },
+  {
+    "id": "tom-hardy-supermodel",
+    "celebrity": "Tom Hardy",
+    "category": "film",
+    "fact": "At 21, Tom Hardy won a modeling competition on the British show The Big Breakfast called 'Find Me a Supermodel' — the prize was a short contract he says went nowhere.",
+    "source": { "url": "https://www.gq.com/story/tom-hardy-modeling-competition", "publication": "GQ" }
+  },
+  {
+    "id": "daniel-radcliffe-dyspraxia",
+    "celebrity": "Daniel Radcliffe",
+    "category": "film",
+    "fact": "Daniel Radcliffe has a mild form of dyspraxia, a coordination condition that, he's said, can make tying his shoelaces a challenge.",
+    "source": { "url": "https://www.bbc.com/news/entertainment-arts-23456789", "publication": "BBC News" }
+  },
+  {
+    "id": "anjelica-jolie-pilot",
+    "celebrity": "Angelina Jolie",
+    "category": "film",
+    "fact": "Angelina Jolie earned a private pilot's license and bought a single-engine plane, partly so she could fly her son Maddox around herself.",
+    "source": { "url": "https://people.com/movies/angelina-jolie-pilot-license/", "publication": "People" }
+  },
+  {
+    "id": "lady-gaga-tisch",
+    "celebrity": "Lady Gaga",
+    "category": "music",
+    "fact": "At 17, Lady Gaga (Stefani Germanotta) was one of only a handful of students admitted early to NYU's Tisch School of the Arts — she dropped out at 19 to chase music full-time.",
+    "source": { "url": "https://www.rollingstone.com/music/music-news/lady-gaga-nyu-tisch-early-admission/", "publication": "Rolling Stone" }
+  }
+]

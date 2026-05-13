@@ -1,0 +1,53 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --paper: #faf7f2;
+  --ink: #0a0a0a;
+  --accent: #ff2d87;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --paper: #0c0c0e;
+    --ink: #f5f3ef;
+  }
+}
+
+html,
+body {
+  background: var(--paper);
+  color: var(--ink);
+}
+
+body {
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+.font-display {
+  letter-spacing: -0.01em;
+}
+
+.headline {
+  font-family: var(--font-display), Impact, "Haettenschweiler", sans-serif;
+  line-height: 0.92;
+  text-transform: uppercase;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.snap-y-mandatory {
+  scroll-snap-type: y mandatory;
+}
+.snap-card {
+  scroll-snap-align: center;
+  scroll-snap-stop: always;
+}
